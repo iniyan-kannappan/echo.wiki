@@ -1,0 +1,1 @@
+The ECHO Project's mission is to break the cycles of neglect and poverty in India by empowering orphans and underprivileged children with education, funds, and emotional support. The project strives to equip these children with the tools and necessities they need to thrive and contribute positively to society.
